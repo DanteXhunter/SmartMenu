@@ -16,7 +16,7 @@ public class ProveedorController {
      */
     public List<Proveedor> obtenerTodos() {
         List<Proveedor> proveedores = new ArrayList<>();
-        String sql = "SELECT * FROM proveedores ORDER BY nombre";
+        String sql = "SELECT * FROM proveedores ORDER BY id ASC";
         
         try (Connection conn = conexionMysql.getConnection();
              Statement stmt = conn.createStatement();

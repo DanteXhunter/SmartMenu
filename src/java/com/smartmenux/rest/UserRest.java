@@ -86,7 +86,7 @@ public class UserRest {
             if (user.getNombre() == null || user.getNombre().trim().isEmpty()) {
                 return Response.status(Response.Status.BAD_REQUEST)
                         .entity("{\"error\": \"El nombre es obligatorio\"}")
-                        .build();
+                        .build();   
             }
             
             if (user.getCorreo() == null || user.getCorreo().trim().isEmpty()) {

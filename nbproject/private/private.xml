@@ -4,19 +4,29 @@
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/PedidoRest.java</file>
-            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/Platillo.java</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/RolController.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/Cliente.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/Inventario.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/PlatilloController.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/PedidoController.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/ProveedorController.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/nbproject/build-impl.xml</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/UserRest.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/ProveedorRest.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/Platillo.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/InventarioController.java</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/Pedido.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/ClienteRest.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/config/conexionMysql.java</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/config/JsonProvider.java</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/PlatilloRest.java</file>
-            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/PlatilloController.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/ClienteController.java</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/User.java</file>
-            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/PedidoController.java</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/Rol.java</file>
-            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/nbproject/build-impl.xml</file>
-            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/.git/config</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/model/Proveedor.java</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/RolRest.java</file>
-            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/UserRest.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/rest/InventarioRest.java</file>
+            <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/.git/config</file>
             <file>file:/Users/cristopherrojas/Documents/SextoSemestre/HTML/smartMenux/src/java/com/smartmenux/controller/UserController.java</file>
         </group>
     </open-files>

@@ -203,7 +203,7 @@ public class PedidoRest {
             
             if (eliminado) {
                 Map<String, String> respuesta = new HashMap<>();
-                respuesta.put("mensaje", "Pedido eliminado correctamente");
+                respuesta.put("mensaje", "Pedido eli    minado correctamente");
                 return Response.ok(respuesta).build();
             } else {
                 return Response.status(Response.Status.INTERNAL_SERVER_ERROR)
